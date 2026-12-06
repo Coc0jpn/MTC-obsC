@@ -11,6 +11,8 @@
 - [[Rhume et grippe]]
 - [[Intro MTC]]
 - [[Acu PubMed]]
-- [[BIBLIO 📚/Atlas d' acupunture ELSEVIER]]
+- [[Atlas d' acupunture ELSEVIER]]
 - [[Compléments d'infos]]
+- [[Le corps point par point]]
+- 
 
